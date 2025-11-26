@@ -1,0 +1,16 @@
+[
+	{
+		"id": 1696012340001,
+		"title": "Great morning workout",
+		"content": "Short, focused session — loved the HIIT circuit.",
+		"rating": 5,
+		"createdAt": "2024-10-30T07:12:20.000Z"
+	},
+	{
+		"id": 1696015385002,
+		"title": "Relaxing yoga",
+		"content": "Perfect cooldown after a busy day.",
+		"rating": 4,
+		"createdAt": "2024-10-30T08:03:05.000Z"
+	}
+]
